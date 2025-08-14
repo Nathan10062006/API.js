@@ -1,0 +1,4 @@
+get : Consultar- select
+post : insert- Inserir
+put :update-Editar
+delete: apagar - delete
