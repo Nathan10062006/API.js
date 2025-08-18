@@ -23,7 +23,7 @@ return M.insertid;
 
 }
 
-export async function assai(id){
+export async function mostrarId(id){
     const comando = `
     select * 
     from itens 

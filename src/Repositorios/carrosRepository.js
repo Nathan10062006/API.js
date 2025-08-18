@@ -11,12 +11,12 @@ export async function inserirCarros(Carrosnovo){
 
 
 const [T]= await Conection.query(comando,[
-    tenisnovo.marca,
-    tenisnovo.cor,
-    tenisnovo.tamanho,
-    tenisnovo.cano_alto,
-    tenisnovo.preco,
-    tenisnovo.data_fabricado
+    Carrosnovo.marca,
+    Carrosnovo.cor,
+    Carrosnovo.tamanho,
+    Carrosnovo.cano_alto,
+    Carrosnovo.preco,
+    Carrosnovo.data_fabricado
 ])
 return T.insertid;
 

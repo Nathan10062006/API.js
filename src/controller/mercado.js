@@ -1,10 +1,14 @@
-import * as repomercado from "../Repositorios/mercadoRepository";
+import * as repomercado from "../Repositorios/mercadoRepository.js";
+import express from 'express'
+const api = express()
+api.use(express.json())
+
 //Mercado
 //Consultar Mercado
 
 api.get('/padaria/:id', async(req, resp)=>{
 let id = Number(req.params.id)
-let registros = await repomercado.listarmercado(id);
+let registros = await repomercado.mostrarId(id);
 resp.send(registros);
 }
 )
@@ -21,3 +25,5 @@ api.post('/carrefour', async(req,resp)=>{
   let id = await adicionarmercado(supermercado);
   resp.send({novoid: id});
 })
+
+export default api;

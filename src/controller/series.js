@@ -1,4 +1,8 @@
-import  * as reposeries from '../Repositorios/seriesRepository'
+import  * as reposeries from '../Repositorios/seriesRepository.js'
+import express from 'express'
+const api = express()
+api.use(express.json())
+
 // Series
 //consultar Series
 api.get('/Series',async(req,resp) => {
@@ -14,3 +18,4 @@ api.post('/Series', async(req,resp)=>{
   let id = await reposeries.inserirSeries(registros);
   resp.send({novoid: id});
 })  
+export default api;
